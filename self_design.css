@@ -1,0 +1,18 @@
+/* * { color: blue !important; } */
+body > app-root > div {
+    background-image: 
+       linear-gradient(
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.9)
+        ),
+       url("file:///./resources/ac041_void棺材胡桃4k.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+body > aside {
+    background: rgba(30, 30, 30, 0.10) !important;
+
+    backdrop-filter: blur(2px) saturate(120%);
+    -webkit-backdrop-filter: blur(12px) saturate(10%);
+}
